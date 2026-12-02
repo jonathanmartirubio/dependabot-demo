@@ -1,0 +1,13 @@
+{
+  "name": "dependabot-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repositorio de pruebas con dependencias vulnerables a propósito. NO USAR.",
+  "dependencies": {
+    "lodash": "4.17.4",
+    "minimist": "0.0.8"
+  },
+  "devDependencies": {
+    "handlebars": "4.0.11"
+  }
+}
