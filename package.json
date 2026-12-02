@@ -1,6 +1,6 @@
 {
   "name": "dependabot-demo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Repositorio de pruebas con dependencias vulnerables a propósito. NO USAR.",
   "dependencies": {
