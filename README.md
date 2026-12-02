@@ -9,3 +9,4 @@ Sirve únicamente para generar alertas de Dependabot y probar la API de triaje (
 | `package.json` | Dependencias npm de producción (`lodash`, `minimist`) y de desarrollo (`handlebars`) → regla `DEV_DEPENDENCY` |
 | `requirements.txt` | Dependencias Python de producción → positivos reales |
 | `examples/requirements.txt` | Manifiesto fuera de producción → regla `NON_PRODUCTION_MANIFEST` |
+
